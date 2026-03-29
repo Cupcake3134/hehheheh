@@ -1,0 +1,12 @@
+{
+  "name": "discord-relay-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that replicates messages from one server to another using multiple bot accounts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^2.14.9"
+  }
+}
